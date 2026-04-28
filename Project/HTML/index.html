@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Horus Parking Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SCREEN 1 -->
+  <div class="screen active" id="screen-1">
+    <h2>Horus Parking</h2>
+    <p>Bienvenido</p>
+    <button onclick="goTo(2)">Iniciar</button>
+  </div>
+
+  <!-- SCREEN 2 -->
+  <div class="screen" id="screen-2">
+    <h2>Vehículo detectado</h2>
+    <div class="plate">ABC123</div>
+    <button onclick="goTo(3)">Continuar</button>
+  </div>
+
+  <!-- SCREEN 3 -->
+  <div class="screen" id="screen-3">
+    <h2>Valor a pagar</h2>
+    <div class="amount">$8.700</div>
+    <button onclick="goTo(4)">Pagar</button>
+  </div>
+
+  <!-- SCREEN 4 -->
+  <div class="screen" id="screen-4">
+    <h2>Método de pago</h2>
+    <button onclick="pay()">Tarjeta</button>
+    <button class="secondary" onclick="pay()">Efectivo</button>
+  </div>
+
+  <!-- SCREEN 5 -->
+  <div class="screen" id="screen-5">
+    <h2>Procesando...</h2>
+    <p>Por favor espera</p>
+  </div>
+
+  <!-- SCREEN 6 -->
+  <div class="screen" id="screen-6">
+    <h2 class="success">Pago exitoso</h2>
+    <p>Puedes salir del parqueadero</p>
+    <button onclick="goTo(1)">Finalizar</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
